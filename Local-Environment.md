@@ -3,6 +3,7 @@
 * mvn 3.5.2
 * git 2.14.3
 * MySql 8.0
+* workbench installed using Octopi...
 
 ## Install Docker
   *  https://manjaro-tutorial.blogspot.ro/2016/12/how-to-install-docker-on-manjaro-1610.html
