@@ -3,8 +3,22 @@
 * mvn 3.5.2
 * git 2.14.3
 * docker https://manjaro-tutorial.blogspot.ro/2016/12/how-to-install-docker-on-manjaro-1610.html
-1. sudo pacman -S docker
-2. sudo sudo systemctl start docker
-3. sudo systemctl status docker
-4. sudo systemctl enable docker
+  * sudo pacman -S docker
+  * sudo sudo systemctl start docker
+  * sudo systemctl status docker
+  * sudo systemctl enable docker
+* mysql in docker https://dev.mysql.com/doc/refman/5.7/en/docker-mysql-getting-started.html
+  * sudo docker pull mysql/mysql-server:8.0
+  * sudo docker run --name=mysql1 -d mysql/mysql-server:8.0
+  * sudo docker ps
+  * docker logs mysql1
+  * sudo docker logs mysql1 2>&1 | grep GENERATED `[Entrypoint] GENERATED ROOT PASSWORD: .ySuxVuk4dIl4hyf(4Lud0pTyKaJ`
+  * sudo docker exec -it mysql1 mysql -uroot -p
+  * ALTER USER 'root'@'localhost' IDENTIFIED BY 'root';
+  * sudo docker exec -it mysql1 bash
+  * sudo docker restart/stop/start mysql1
+  * sudo docker rm mysql1
+
+
+  
 
