@@ -1,4 +1,4 @@
-# local
+# Installed
 * java 1.8 installed
 * mvn 3.5.2
 * git 2.14.3
