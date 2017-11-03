@@ -21,9 +21,12 @@
   * sudo docker logs mysql1 2>&1 | grep GENERATED `[Entrypoint] GENERATED ROOT PASSWORD: .ySuxVuk4dIl4hyf(4Lud0pTyKaJ`
   * sudo docker exec -it mysql1 mysql -uroot -p
   * ALTER USER 'root'@'localhost' IDENTIFIED BY 'root';
+  * GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY 'password';
   * sudo docker exec -it mysql1 bash
   * sudo docker restart/stop/start mysql1
   * sudo docker rm mysql1
+
+
 
 
   
