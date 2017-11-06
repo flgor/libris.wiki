@@ -5,12 +5,15 @@
 * MySql 8.0
 * workbench installed using Octopi...
 
-## Install Docker
+## Install Docker Manjaro
   *  https://manjaro-tutorial.blogspot.ro/2016/12/how-to-install-docker-on-manjaro-1610.html
   * sudo pacman -S docker
   * sudo sudo systemctl start docker
   * sudo systemctl status docker
   * sudo systemctl enable docker
+
+## Install Docker Os X
+  * brew cask install docker
 
 ## Install MySql in Docker
   * https://dev.mysql.com/doc/refman/5.7/en/docker-mysql-getting-started.html
