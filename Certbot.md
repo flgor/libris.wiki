@@ -12,3 +12,11 @@ Results:
    version of this certificate in the future, simply run certbot
    again. To non-interactively renew *all* of your certificates, run
    "certbot renew"`
+
+h1. Convert to .h12
+`openssl pkcs12 -export -in fullchain.pem \
+-inkey privkey.pem \
+-out keystore.p12 \
+-name libris \
+-CAfile chain.pem \
+-caname root`
