@@ -1,3 +1,5 @@
+https://www.digitalocean.com/community/tutorials/how-to-use-certbot-standalone-mode-to-retrieve-let-s-encrypt-ssl-certificates
+
 `certbot certonly --standalone --preferred-challenges http -d libris.xyz`
 
 Results:
