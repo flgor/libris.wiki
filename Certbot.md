@@ -22,3 +22,4 @@ Results:
 
 https://www.heydari.be/spring-boot-application-secured-by-a-lets-encrypt-certificate/
 Will rollback eveything and use nginx but it was a good try.
+
