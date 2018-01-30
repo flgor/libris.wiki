@@ -23,3 +23,9 @@ Results:
 https://www.heydari.be/spring-boot-application-secured-by-a-lets-encrypt-certificate/
 Will rollback eveything and use nginx but it was a good try.
 
+# Local keystore generation self sign:
+`keytool -genkey -alias libris -storetype PKCS12 -keyalg RSA -keysize 2048 -keystore keystore.p12 -validity 3650 \
+-dname "CN=Florin Grozea, OU=Libris" \
+-keypass libris \
+-storepass libris`
+
